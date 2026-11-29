@@ -899,12 +899,15 @@
         </section>
 
         <!-- OFICINAS -->
-        <section id="oficinas" class="pt-2 pb-24 md:pt-[7.2rem] md:pb-32 bg-[#e9e9e9] scroll-mt-24 md:scroll-mt-0" style="background-image: url('Fondo 2.jpg'); margin: 0; min-height: 100vh; display: flex; justify-content: center; align-items: center; background-repeat: no-repeat; background-size: cover; background-position: center; ">
-            <div class="text-center max-w-7xl mx-auto px-6 sm:px-8">
+        <section id="oficinas" class="relative min-h-screen flex items-start md:items-center justify-center pt-24 pb-16 md:py-24 overflow-hidden scroll-mt-24 md:scroll-mt-0">                  
 
-                <h2 class="text-3xl sm:text-4xl md:text-5xl text-[#ffffff] mb-4 md:mb-0 md:-translate-y-[20%] text-sombra">Nuestras oficinas</h2>
+            <div class="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat transition-transform duration-[10000ms] scale-105 hover:scale-100" style="background-image: url('Fondo 2.jpg');">
 
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 justify-items-center md:translate-y-[2%]">
+                <div class="relative w-full text-center max-w-7xl mx-auto px-6 sm:px-8 z-20"><br /><br /><br /><br /></div>
+
+                <h2 class="text-3xl sm:text-4xl md:text-5xl text-[#ffffff] mb-6 md:mb-10 text-sombra text-center">Nuestras oficinas</h2>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 justify-items-center">
                     <!-- Mapa 1: Valdivia -->
                     <article class="text-center space-y-[0.1rem] w-full">
                         <h3 class="sm:text-lg font-semibold text-[#EEEEEE] sm:hidden">VALDIVIA <br />Calle Maipú N.° 251 | Oficina 301-B</h3>
@@ -925,6 +928,7 @@
                                 title="Mapa de la oficina de Lanco"></iframe>
                     </article>
                 </div>
+
             </div>
         </section>
 
