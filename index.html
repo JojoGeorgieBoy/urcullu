@@ -508,6 +508,8 @@
 
         @media (max-width: 640px) {
             iframe {
+                width: 100%;
+                max-width: 100%;
                 height: 300px;
                 max-height: 300px;
             }
@@ -900,15 +902,17 @@
         </section>
 
         <!-- OFICINAS -->
-        <section id="oficinas" class="relative min-h-screen flex items-start md:items-center justify-center pt-24 pb-16 md:py-24 overflow-hidden scroll-mt-24 md:scroll-mt-0">                  
+        <section id="oficinas" class="relative md:min-h-screen flex items-start md:items-center justify-center pt-24 pb-16 md:py-24 overflow-hidden scroll-mt-24 md:scroll-mt-0">                  
 
-            <div class="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat transition-transform duration-[10000ms] scale-105 hover:scale-100" style="background-image: url('Fondo 2.jpg');">
+            <div class="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat transition-transform duration-[10000ms] scale-105 hover:scale-100" style="background-image: url('Fondo 2.jpg');"></div>
 
-                <div class="relative w-full text-center max-w-7xl mx-auto px-6 sm:px-8 z-20"><br /><br /><br /><br /></div>
+            <div class="relative z-10 w-full md:absolute md:inset-0">
+
+                <div class="hidden md:block relative w-full text-center max-w-7xl mx-auto px-6 sm:px-8 z-20"><br /><br /><br /><br /></div>
 
                 <h2 class="text-3xl sm:text-4xl md:text-5xl text-[#ffffff] mb-6 md:mb-10 text-sombra text-center">Nuestras oficinas</h2>
 
-                <div class="grid grid-cols-1 xl:grid-cols-[repeat(2,max-content)] gap-10 xl:gap-8 justify-items-center xl:justify-center mx-auto px-4">
+                <div class="grid grid-cols-1 xl:grid-cols-[repeat(2,max-content)] gap-8 xl:gap-8 justify-items-center xl:justify-center mx-auto px-5 sm:px-4">
                     <!-- Mapa 1: Valdivia -->
                     <article class="text-center space-y-[0.1rem] w-full">
                         <h3 class="sm:text-lg font-semibold text-[#EEEEEE] sm:hidden">VALDIVIA <br />Calle Maipú N.° 251 | Oficina 301-B</h3>
