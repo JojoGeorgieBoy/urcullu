@@ -150,6 +150,17 @@
             }
         }
 
+        /* Desktop (>=1024px): cada sección ocupa exactamente el alto real de la ventana (también en F11),
+           en vez de los escalones fijos en px de arriba, que dejaban asomar la sección siguiente.
+           min-height (no max-height): si el contenido es más alto, la sección crece sin superponerse. */
+        @media (min-width: 1024px) {
+            #historia, #quienes-somos, #servicios, #nuestros-abogados, #contacto, #oficinas {
+                height: auto;
+                max-height: none;
+                min-height: 100vh;
+            }
+        }
+
     </style>
 
 </head>
@@ -901,7 +912,7 @@
         </section>
 
         <!-- OFICINAS -->
-        <section id="oficinas" class="relative md:min-h-screen flex items-start md:items-center justify-center pt-24 pb-16 md:py-24 overflow-hidden scroll-mt-24 md:scroll-mt-0">                  
+        <section id="oficinas" class="relative md:min-h-screen flex items-start md:items-center justify-center pt-24 pb-16 md:py-24 overflow-hidden scroll-mt-0">
 
             <div class="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat transition-transform duration-[10000ms] scale-105 hover:scale-100" style="background-image: url('Fondo 2.jpg');"></div>
 
@@ -1458,26 +1469,8 @@
             const now = isFullscreen();
             if (now !== wasFullscreen) {
                 wasFullscreen = now;
-                document.getElementById("historia").style.height = document.getElementById("historia").offsetHeight * 1.2 + "px"; // Ajuste de altura para evitar que el scroll se quede en la mitad de la sección al salir de pantalla completa;
-                document.getElementById("quienes-somos").style.height = document.getElementById("quienes-somos").offsetHeight * 1.2 + "px";
-                document.getElementById("servicios").style.height = document.getElementById("servicios").offsetHeight * 1.2 + "px";
-                document.getElementById("nuestros-abogados").style.height = document.getElementById("nuestros-abogados").offsetHeight * 1.2 + "px";
-                document.getElementById("oficinas").style.height = document.getElementById("oficinas").offsetHeight * 1.2 + "px";
-                document.getElementById("contacto").style.height = document.getElementById("contacto").offsetHeight * 1.2 + "px";
-                document.getElementById("sectionhorariosytelefonos").style.height = document.getElementById("sectionhorariosytelefonos").offsetHeight * 1.2 + "px";
-                document.getElementById("footer").style.height = document.getElementById("footer").offsetHeight * 1.2 + "px";
                 goToHero();
             }
-            else if (now) {
-                document.getElementById("historia").style.height = document.getElementById("historia").offsetHeight * 1 + "px";
-                document.getElementById("quienes-somos").style.height = document.getElementById("quienes-somos").offsetHeight * 1 + "px";
-                document.getElementById("servicios").style.height = document.getElementById("servicios").offsetHeight * 1 + "px";
-                document.getElementById("nuestros-abogados").style.height = document.getElementById("nuestros-abogados").offsetHeight * 1 + "px";
-                document.getElementById("oficinas").style.height = document.getElementById("oficinas").offsetHeight * 1 + "px";
-                document.getElementById("contacto").style.height = document.getElementById("contacto").offsetHeight * 1 + "px";
-                document.getElementById("sectionhorariosytelefonos").style.height = document.getElementById("sectionhorariosytelefonos").offsetHeight * 1 + "px";
-                document.getElementById("footer").style.height = document.getElementById("footer").offsetHeight * 1 + "px";
-            }   
         };
 
         document.addEventListener("fullscreenchange", check);
